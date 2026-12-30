@@ -1,0 +1,11 @@
+{
+    "compilerOptions": {
+      "target": "es2022",
+      "module": "nodenext",
+      "strict": true,
+      "experimentalDecorators": true,
+      "allowImportingTsExtensions": true,
+      "noEmit": true,
+      "types": ["node"]
+    }
+  }

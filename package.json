@@ -4,15 +4,11 @@
   "description": "Projects repeated credits and expenses to create a monthly budget",
   "main": "index.js",
   "scripts": {
-    "start": "concurrently \"cd client && npm run start\" \"cd server && npm run start\"",
-    "dev": "concurrently \"cd client && npm run dev\" \"cd server && npm run dev\"",
-    "test": "concurrently \"cd client && npm run test\" \"cd server && npm run test\"",
-    "install": "concurrently \"cd client && npm install\" \"cd server && npm install\""
+   
   },
   "author": "",
   "license": "Apache-2.0",
   "dependencies": {
-    "concurrently": "^9.2.5",
-    "express": "^5.3.0"
+    "concurrently": "^9.2.5"
   }
 }
